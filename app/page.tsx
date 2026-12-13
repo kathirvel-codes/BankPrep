@@ -5,30 +5,7 @@ export default function Home() {
     <main className="min-h-screen bg-white text-slate-900">
 
       {/* Navigation Bar */}
-      <nav className="border-b border-slate-100">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-
-          <a href="#" className="text-2xl font-extrabold tracking-tight text-blue-800">
-            Bank<span className="text-slate-900">Prep</span>
-            <span className="ml-1 text-blue-600">.</span>
-          </a>
-
-          <div className="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
-            <a href="#home" className="hover:text-blue-700">Home</a>
-            <a href="#exams" className="hover:text-blue-700">Exams</a>
-            <a href="#features" className="hover:text-blue-700">Features</a>
-            <a href="#about" className="hover:text-blue-700">About</a>
-          </div>
-
-          <a
-            href="#exams"
-            className="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800"
-          >
-            Get Started
-          </a>
-
-        </div>
-      </nav>
+      
 
       {/* Hero Section */}
       <section id="home" className="relative overflow-hidden bg-slate-50">
@@ -144,6 +121,107 @@ export default function Home() {
 
         </div>
       </section>
+
+      {/* Explore Subjects Section */}
+      <section id="subjects" className="bg-white py-24">
+        <div className="mx-auto max-w-7xl px-6">
+
+          <div className="text-center">
+            <p className="font-semibold uppercase tracking-widest text-blue-700">
+              Build your fundamentals
+            </p>
+
+            <h2 className="mt-3 text-3xl font-extrabold text-slate-950 sm:text-4xl">
+              Explore Subjects
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+              Strengthen your concepts with subject-wise and
+              topic-wise practice. Learn at your own pace.
+            </p>
+          </div>
+
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+            <div className="rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-xl font-bold text-blue-700">
+                01
+              </div>
+              <h3 className="mt-6 text-xl font-bold">
+                Quantitative Aptitude
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Improve your calculation speed and problem-solving
+                skills through mathematics practice.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-xl font-bold text-blue-700">
+                02
+              </div>
+              <h3 className="mt-6 text-xl font-bold">
+                Reasoning Ability
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Develop logical thinking with puzzles, seating
+                arrangements and other reasoning topics.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-xl font-bold text-blue-700">
+                03
+              </div>
+              <h3 className="mt-6 text-xl font-bold">
+                English Language
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Practise grammar, vocabulary, reading comprehension
+                and verbal ability.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-xl font-bold text-blue-700">
+                04
+              </div>
+              <h3 className="mt-6 text-xl font-bold">
+                General Awareness
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Improve your knowledge of current events and
+                important general awareness topics.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-100 text-xl font-bold text-blue-700">
+                05
+              </div>
+              <h3 className="mt-6 text-xl font-bold">
+                Banking Awareness
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Learn banking concepts, financial terminology,
+                RBI functions and economic fundamentals.
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-blue-800 p-7 text-white">
+              <h3 className="text-2xl font-bold">
+                Learn. Practise. Improve.
+              </h3>
+              <p className="mt-3 leading-7 text-blue-100">
+                Choose a subject, explore its topics and improve
+                your preparation one step at a time.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
 
       {/* Exams Section */}
       <section id="exams" className="mx-auto max-w-7xl px-6 py-24">
@@ -306,25 +384,8 @@ export default function Home() {
 
       </section>
 
-      {/* Footer */}
-      <footer className="bg-slate-950 py-10 text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-6 md:flex-row">
-
-          <div>
-            <h2 className="text-2xl font-extrabold">
-              Bank<span className="text-blue-400">Prep</span>
-            </h2>
-            <p className="mt-2 text-sm text-slate-400">
-              Learn. Practice. Improve. Achieve.
-            </p>
-          </div>
-
-          <p className="text-sm text-slate-400">
-            © 2026 BankPrep. Built for banking aspirants.
-          </p>
-
-        </div>
-      </footer>
+      
+      
 
     </main>
   );
