@@ -7,35 +7,45 @@ const subjects = [
     name: "Quantitative Aptitude",
     description:
       "Improve calculation speed and problem-solving skills through mathematics.",
-    topics: "Simplification, Number Series, Percentage, Profit and Loss, Time and Work",
+    topics:
+      "Simplification, Number Series, Percentage, Profit and Loss, Time and Work",
+    href: "/subjects/quantitative-aptitude",
   },
   {
     number: "02",
     name: "Reasoning Ability",
     description:
       "Develop logical thinking and analytical skills through different reasoning problems.",
-    topics: "Puzzles, Seating Arrangement, Syllogism, Coding-Decoding, Inequality",
+    topics:
+      "Puzzles, Seating Arrangement, Syllogism, Coding-Decoding, Inequality",
+    href: null,
   },
   {
     number: "03",
     name: "English Language",
     description:
       "Improve grammar, vocabulary, reading comprehension and verbal ability.",
-    topics: "Reading Comprehension, Error Detection, Cloze Test, Vocabulary, Para Jumbles",
+    topics:
+      "Reading Comprehension, Error Detection, Cloze Test, Vocabulary, Para Jumbles",
+    href: null,
   },
   {
     number: "04",
     name: "General Awareness",
     description:
       "Stay informed about important events, developments and general knowledge.",
-    topics: "Current Affairs, Static GK, Economy, National and International News",
+    topics:
+      "Current Affairs, Static GK, Economy, National and International News",
+    href: null,
   },
   {
     number: "05",
     name: "Banking Awareness",
     description:
       "Understand banking concepts, financial systems and important economic terminology.",
-    topics: "RBI, Banking History, Financial Awareness, Monetary Policy, Banking Terms",
+    topics:
+      "RBI, Banking History, Financial Awareness, Monetary Policy, Banking Terms",
+    href: null,
   },
 ];
 
@@ -91,9 +101,18 @@ export default function SubjectsPage() {
               </div>
 
               <div className="mt-6">
-                <span className="font-semibold text-blue-700">
-                  Topic practice coming soon
-                </span>
+                {subject.href ? (
+                  <Link
+                    href={subject.href}
+                    className="font-semibold text-blue-700 transition hover:text-blue-900"
+                  >
+                    Explore Subject →
+                  </Link>
+                ) : (
+                  <span className="font-semibold text-slate-400">
+                    Topic practice coming soon
+                  </span>
+                )}
               </div>
             </div>
           ))}
@@ -114,3 +133,4 @@ export default function SubjectsPage() {
     </main>
   );
 }
+
